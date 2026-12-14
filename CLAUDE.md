@@ -34,6 +34,7 @@ A knowledge plugin *is* an OKF bundle, packaged as a plugin only so it can be ve
 - `architecture/` (`type: Architecture`): design of the marketplace.
 - `decisions/` (`type: Decision`): ADRs, numbered `NNNN-slug.md`.
 - `runbooks/` (`type: Playbook`): procedures to add, change and release plugins.
+- `references/` (`type: Reference`): external sources useful to the marketplace, such as the official Claude Code plugin and marketplace docs.
 
 The `okf` plugin (from the OKF repo) is enabled in `.claude/settings.json`: use `okf-generate` to write, update, migrate or validate a bundle and `okf-consume` to answer questions from one.
 
