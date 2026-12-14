@@ -9,3 +9,4 @@ description: Architecture, decisions, and procedures of this Claude Code plugin 
 * [Architecture](architecture/index.md) - Design of the marketplace and how its plugins fit together.
 * [Decisions](decisions/index.md) - Architecture decision records.
 * [Runbooks](runbooks/index.md) - Procedures to add, change, and release plugins.
+* [References](references/index.md) - External sources useful to build and run the marketplace, such as official documentation.
